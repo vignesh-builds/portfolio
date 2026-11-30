@@ -1,7 +1,8 @@
-// =========================================================
-// All portfolio content lives here.
-// To update the site, edit this file. No need to touch components.
-// =========================================================
+
+ // =========================================================
+ // All portfolio content lives here.
+ // To update the site, edit this file. No need to touch components.
+ // =========================================================
 
 export const profile = {
   name: "S. Vignesh",
@@ -64,22 +65,44 @@ export const skills = [
     icon: "layout",
     items: ["HTML", "CSS", "JavaScript", "React"],
   },
-  { group: "Database", icon: "db", items: ["PostgreSQL", "MySQL", "SQL" , "Supabase"] },
+  {
+    group: "Database",
+    icon: "db",
+    items: [
+      "PostgreSQL",
+      "MySQL",
+      "SQL",
+      "Supabase (PostgreSQL)",
+    ],
+  },
   {
     group: "Tools & Others",
     icon: "tools",
-    items: ["Git", "GitHub", "Postman", "IntelliJ IDEA", "Maven", "Brevo"],
+    items: [
+      "Git",
+      "GitHub",
+      "Postman",
+      "IntelliJ IDEA",
+      "Maven",
+      "DSA",
+      "Brevo (Email Service)",
+    ],
   },
 ];
 
 export const projects = [
   {
     title: "CarePoint",
-    image: "/carepoint.jpg", // Prepended leading slash for path consistency
+    image: "/carepoint.jpg",
     type: "Personal project",
     kind: "hospital",
     tone: "blue",
-    flow: ["React", "Spring Boot REST API", "PostgreSQL"],
+    flow: [
+      "React",
+      "Spring Boot REST API",
+      "Supabase (PostgreSQL)",
+      "Brevo",
+    ],
     summary:
       "A full-stack healthcare portal streamlining patient onboarding, doctor scheduling, and appointment lifecycle management.",
     points: [
@@ -88,7 +111,15 @@ export const projects = [
       "Developed a responsive React interface featuring real-time form validation and intuitive booking workflows.",
       "Validated comprehensive request/response payloads, edge cases, and status codes via Postman test collections.",
     ],
-    stack: ["Java", "Spring Boot", "React", "PostgreSQL", "REST APIs", "Maven"],
+    stack: [
+      "Java",
+      "Spring Boot",
+      "React",
+      "Supabase (PostgreSQL)",
+      "REST APIs",
+      "Maven",
+      "Brevo",
+    ],
     links: [
       {
         label: "View live demo",
@@ -101,28 +132,38 @@ export const projects = [
       },
     ],
   },
+
   {
     title: "ShopEasy",
     image: "/shopeasy.jpg",
     type: "Personal project",
     kind: "shop",
     tone: "sun",
-    flow: ["React", "Spring Boot REST API", "PostgreSQL"],
+    flow: [
+      "React",
+      "Spring Boot REST API",
+      "Supabase (PostgreSQL)",
+      "Brevo",
+    ],
     summary:
       "A full-stack e-commerce platform supporting product discovery, cart state persistence, secure checkout, and order fulfillment.",
     points: [
       "Developed modular REST APIs with Spring Boot to handle catalog filtering, cart operations, and transaction flows.",
       "Implemented role-based access control (RBAC) and route protection using Spring Security and JWT authentication.",
-      "Modeled relational database schemas in PostgreSQL with indexes on high-frequency product and order queries.",
+      "Modeled relational database schemas with Supabase PostgreSQL and indexes on high-frequency product and order queries.",
       "Built a modern React storefront incorporating client-side state management for cart synchronization and responsive checkout.",
+      "Integrated Brevo for email notifications and communication.",
     ],
     stack: [
       "Java",
       "Spring Boot",
       "Spring Security",
       "React",
-      "Supabase",
+      "Supabase (PostgreSQL)",
+      "REST APIs",
+      "JWT",
       "Brevo",
+      "Maven",
     ],
     links: [
       {
@@ -137,14 +178,18 @@ export const projects = [
     ],
   },
 
-  
   {
     title: "JobConnect",
     image: "/jobconnect.jpg",
     type: "Personal project",
     kind: "job",
     tone: "blue",
-    flow: ["React", "Spring Boot REST API", "PostgreSQL"],
+    flow: [
+      "React",
+      "Spring Boot REST API",
+      "Supabase (PostgreSQL)",
+      "Brevo",
+    ],
     summary:
       "A full-stack job portal connecting job seekers and recruiters through secure authentication, job management, and application tracking.",
     points: [
@@ -153,7 +198,8 @@ export const projects = [
       "Built job seeker features including profile management, resume uploads, job applications, and saved jobs.",
       "Implemented recruiter features for company profiles, job postings, applicant management, and interview scheduling.",
       "Developed an admin dashboard for user management, job moderation, and platform monitoring.",
-      "Integrated PostgreSQL for relational data management and React for responsive user interfaces."
+      "Integrated Supabase PostgreSQL for relational data management and React for responsive user interfaces.",
+      "Integrated Brevo for email notifications and communication.",
     ],
     stack: [
       "Java 21",
@@ -161,18 +207,18 @@ export const projects = [
       "Spring Security",
       "JWT",
       "React",
-      "Supabase",
+      "Supabase (PostgreSQL)",
       "REST APIs",
-      "Brevo"
+      "Brevo",
+      "Maven",
     ],
     links: [
       {
         label: "View code on GitHub",
-        url: "YOUR_JOBCONNECT_GITHUB_REPOSITORY_URL"
-      }
+        url: "YOUR_JOBCONNECT_GITHUB_REPOSITORY_URL",
+      },
     ],
   },
-
 ];
 
 export const education = [
@@ -192,7 +238,10 @@ export const achievements = [
   {
     title: "Problem solving on LeetCode",
     text: "Solved 160+ problems covering arrays, strings, HashMap, stack and queue.",
-    link: { label: "View LeetCode profile", url: profile.leetcode.url },
+    link: {
+      label: "View LeetCode profile",
+      url: profile.leetcode.url,
+    },
   },
   {
     title: "Technical symposium winner",
@@ -204,6 +253,6 @@ export const achievements = [
   },
   {
     title: "Typewriting examinations",
-    text: "Junior level : First Class,  Senior level : Distinction with First Class.",
+    text: "Junior level : First Class, Senior level : Distinction with First Class.",
   },
 ];
