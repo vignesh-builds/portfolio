@@ -83,7 +83,6 @@ export const skills = [
       "GitHub",
       "Postman",
       "IntelliJ IDEA",
-      "Maven",
       "DSA",
       "Brevo (Email Service)",
     ],
@@ -117,7 +116,6 @@ export const projects = [
       "React",
       "Supabase (PostgreSQL)",
       "REST APIs",
-      "Maven",
       "Brevo",
     ],
     links: [
@@ -163,7 +161,6 @@ export const projects = [
       "REST APIs",
       "JWT",
       "Brevo",
-      "Maven",
     ],
     links: [
       {
@@ -210,7 +207,6 @@ export const projects = [
       "Supabase (PostgreSQL)",
       "REST APIs",
       "Brevo",
-      "Maven",
     ],
     links: [
       {
