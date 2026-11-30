@@ -220,7 +220,7 @@ export const projects = [
       },
       {
         label: "View code on GitHub",
-        url: "https://github.com/vignesh-builds/ShopEasy",
+        url: "https://github.com/vignesh-builds/job_portal",
       },
     ],
   },
