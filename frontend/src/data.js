@@ -28,8 +28,8 @@ export const profile = {
 
 // Quick-scan numbers shown right under the hero
 export const stats = [
-  { value: "140+", label: "LeetCode problems solved" },
-  { value: "2", label: "Full-stack apps built" },
+  { value: "160+", label: "LeetCode problems solved" },
+  { value: "", label: "Full-stack apps built" },
   { value: "1st", label: "Place in coding and debugging contests" },
   { value: "2027", label: "B.E. Computer Science graduate" },
 ];
@@ -64,11 +64,11 @@ export const skills = [
     icon: "layout",
     items: ["HTML", "CSS", "JavaScript", "React"],
   },
-  { group: "Database", icon: "db", items: ["PostgreSQL", "MySQL", "SQL"] },
+  { group: "Database", icon: "db", items: ["PostgreSQL", "MySQL", "SQL" , "Supabase"] },
   {
     group: "Tools & Others",
     icon: "tools",
-    items: ["Git", "GitHub", "Postman", "IntelliJ IDEA", "Maven", "DSA"],
+    items: ["Git", "GitHub", "Postman", "IntelliJ IDEA", "Maven", "Brevo"],
   },
 ];
 
