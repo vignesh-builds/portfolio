@@ -29,7 +29,7 @@ export const profile = {
 // Quick-scan numbers shown right under the hero
 export const stats = [
   { value: "160+", label: "LeetCode problems solved" },
-  { value: "", label: "Full-stack apps built" },
+  { value: "03", label: "Full-stack apps built" },
   { value: "1st", label: "Place in coding and debugging contests" },
   { value: "2027", label: "B.E. Computer Science graduate" },
 ];
