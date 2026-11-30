@@ -214,8 +214,13 @@ export const projects = [
     ],
     links: [
       {
+        label: "View live demo",
+        url: "https://jobconnect-frontend-7okt.onrender.com",
+        primary: true,
+      },
+      {
         label: "View code on GitHub",
-        url: "YOUR_JOBCONNECT_GITHUB_REPOSITORY_URL",
+        url: "https://github.com/vignesh-builds/ShopEasy",
       },
     ],
   },
