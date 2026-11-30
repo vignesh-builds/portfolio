@@ -154,7 +154,7 @@ export const education = [
 export const achievements = [
   {
     title: "Problem solving on LeetCode",
-    text: "Solved 140+ problems covering arrays, strings, HashMap, stack and queue.",
+    text: "Solved 160+ problems covering arrays, strings, HashMap, stack and queue.",
     link: { label: "View LeetCode profile", url: profile.leetcode.url },
   },
   {
