@@ -121,8 +121,8 @@ export const projects = [
       "Spring Boot",
       "Spring Security",
       "React",
-      "PostgreSQL",
-      "Maven",
+      "Supabase",
+      "Brevo",
     ],
     links: [
       {
@@ -136,6 +136,43 @@ export const projects = [
       },
     ],
   },
+
+  
+  {
+    title: "JobConnect",
+    image: "/jobconnect.jpg",
+    type: "Personal project",
+    kind: "job",
+    tone: "blue",
+    flow: ["React", "Spring Boot REST API", "PostgreSQL"],
+    summary:
+      "A full-stack job portal connecting job seekers and recruiters through secure authentication, job management, and application tracking.",
+    points: [
+      "Implemented JWT-based authentication and role-based access control for Job Seekers, Recruiters, and Admins using Spring Security.",
+      "Developed REST APIs for job searching, filtering, sorting, and pagination.",
+      "Built job seeker features including profile management, resume uploads, job applications, and saved jobs.",
+      "Implemented recruiter features for company profiles, job postings, applicant management, and interview scheduling.",
+      "Developed an admin dashboard for user management, job moderation, and platform monitoring.",
+      "Integrated PostgreSQL for relational data management and React for responsive user interfaces."
+    ],
+    stack: [
+      "Java 21",
+      "Spring Boot",
+      "Spring Security",
+      "JWT",
+      "React",
+      "Supabase",
+      "REST APIs",
+      "Brevo"
+    ],
+    links: [
+      {
+        label: "View code on GitHub",
+        url: "YOUR_JOBCONNECT_GITHUB_REPOSITORY_URL"
+      }
+    ],
+  },
+
 ];
 
 export const education = [
